@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos - studiod'hora</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="LOGO 02.png" alt="studiod'hora" style="max-height: 50px;">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Soluções</a></li>
+                    <li><a href="projetos.html" class="active">Projetos</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Hero -->
+    <section class="projects-hero">
+        <div class="container">
+            <h1>Nossos Projetos</h1>
+            <p>Conheça alguns dos nossos cases de sucesso</p>
+        </div>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section class="projects-content">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="restaurante">Restaurante</button>
+                <button class="filter-btn" data-filter="cafe">Café</button>
+                <button class="filter-btn" data-filter="bar">Bar</button>
+                <button class="filter-btn" data-filter="food-service">Food Service</button>
+                <button class="filter-btn" data-filter="delicatessen">Delicatessen</button>
+                <button class="filter-btn" data-filter="fast-food">Fast Food</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Clube Alphaville -->
+                <div class="project-card" data-category="restaurante" data-id="clube-alphaville">
+                    <div class="project-image">
+                        <span class="project-tag">Restaurante</span>
+                        <img src="assets/projects/clube-alphaville/Imagem1.png" alt="Clube Alphaville">
+                    </div>
+                    <div class="project-info">
+                        <h3>Clube Alphaville</h3>
+                        <div class="project-meta">
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> São Paulo, SP</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3v18h18" />
+                                    <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+                                </svg> 450m²</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> 2023</span>
+                        </div>
+                        <p>Projeto completo para restaurante de alta gastronomia com capacidade para 80 pessoas.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2: Hotel Via dos Corais -->
+                <div class="project-card" data-category="food-service" data-id="hotel-via-dos-corais">
+                    <!-- Using 'Food Service' loosely for hotel here or fit it into generic -->
+                    <div class="project-image">
+                        <span class="project-tag">Hotel</span>
+                        <img src="assets/projects/hotel-via-dos-corais/1.jfif" alt="Hotel Via dos Corais">
+                    </div>
+                    <div class="project-info">
+                        <h3>Hotel Via dos Corais</h3>
+                        <div class="project-meta">
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> Bahia</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3v18h18" />
+                                    <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+                                </svg> 1200m²</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> 2022</span>
+                        </div>
+                        <p>Reestruturação das áreas de alimentação e lazer, integrando modernidade e conforto.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3: Jopan -->
+                <div class="project-card" data-category="delicatessen" data-id="jopan">
+                    <div class="project-image">
+                        <span class="project-tag">Delicatessen</span>
+                        <img src="assets/projects/jopan/Enscape_2025-08-02-15-25-21.png" alt="Jopan Delicatessen">
+                    </div>
+                    <div class="project-info">
+                        <h3>Jopan Delicatessen</h3>
+                        <div class="project-meta">
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> Recife, PE</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3v18h18" />
+                                    <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+                                </svg> 200m²</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> 2023</span>
+                        </div>
+                        <p>Espaço gourmet sofisticado com padaria artesanal e área de convivência.</p>
+                    </div>
+                </div>
+
+                <!-- Project 4: Toca do Cobra -->
+                <div class="project-card" data-category="bar" data-id="toca-do-cobra">
+                    <div class="project-image">
+                        <span class="project-tag">Bar</span>
+                        <img src="assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena2.png"
+                            alt="Toca do Cobra">
+                    </div>
+                    <div class="project-info">
+                        <h3>Toca do Cobra</h3>
+                        <div class="project-meta">
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> Salvador, BA</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 3v18h18" />
+                                    <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+                                </svg> 150m²</span>
+                            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> 2023</span>
+                        </div>
+                        <p>Ambiente descontraído e temático, focado na experiência do cliente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <div class="container">
+            <h2>Pronto para transformar seu espaço?</h2>
+            <p>Vamos criar juntos um projeto que eleva sua marca e encanta seus clientes</p>
+            <a href="#" class="btn btn-primary">Iniciar Projeto &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Project Gallery Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Project Name</h2>
+            <div class="gallery-grid" id="modal-gallery">
+                <!-- Images will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Project Data with Image Lists
+        const projectsData = {
+            'clube-alphaville': {
+                title: 'Clube Alphaville',
+                images: [
+                    'assets/projects/clube-alphaville/Imagem1.png',
+                    'assets/projects/clube-alphaville/Imagem5.png',
+                    'assets/projects/clube-alphaville/Imagem6.png',
+                    'assets/projects/clube-alphaville/Imagem7.png',
+                    'assets/projects/clube-alphaville/Imagem9.png',
+                    'assets/projects/clube-alphaville/Imagem11.png',
+                    'assets/projects/clube-alphaville/Imagem12.png',
+                    'assets/projects/clube-alphaville/Imagem17.png'
+                ]
+            },
+            'hotel-via-dos-corais': {
+                title: 'Hotel Via dos Corais',
+                images: [
+                    'assets/projects/hotel-via-dos-corais/1.jfif',
+                    'assets/projects/hotel-via-dos-corais/2.jfif'
+                ]
+            },
+            'jopan': {
+                title: 'Jopan Delicatessen',
+                images: [
+                    'assets/projects/jopan/Enscape_2025-08-02-15-25-21.png',
+                    'assets/projects/jopan/Enscape_2025-08-02-15-30-15.png',
+                    'assets/projects/jopan/Enscape_2025-08-02-15-41-25_Cena2.png',
+                    'assets/projects/jopan/Enscape_2025-08-02-15-41-25_Cena5.png',
+                    'assets/projects/jopan/Enscape_2025-08-02-15-41-25_Cena7.png',
+                    'assets/projects/jopan/Enscape_2025-08-03-08-21-48_Cena2.png',
+                    'assets/projects/jopan/Enscape_2025-08-03-08-21-48_Cena3.png',
+                    'assets/projects/jopan/Enscape_2025-08-03-08-21-48_Cena4.png',
+                    'assets/projects/jopan/Enscape_2025-08-03-08-21-48_Cena5.png'
+                ]
+            },
+            'toca-do-cobra': {
+                title: 'Toca do Cobra',
+                images: [
+                    'assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena1.png',
+                    'assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena2.png',
+                    'assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena3.png',
+                    'assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena4.png',
+                    'assets/projects/toca-do-cobra/Enscape_2025-08-21-10-21-50_Cena5.png'
+                ]
+            }
+        };
+
+        // Modal Logic
+        const modal = document.getElementById('project-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalGallery = document.getElementById('modal-gallery');
+        const closeModal = document.querySelector('.close-modal');
+
+        function openGallery(projectId) {
+            const project = projectsData[projectId];
+            if (!project) return;
+
+            modalTitle.textContent = project.title;
+            modalGallery.innerHTML = ''; // Clear previous
+
+            project.images.forEach(imgSrc => {
+                const img = document.createElement('img');
+                img.src = imgSrc;
+                img.alt = project.title;
+                img.loading = 'lazy';
+                modalGallery.appendChild(img);
+            });
+
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden'; // Disable scroll
+        }
+
+        closeModal.onclick = function () {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Enable scroll
+        }
+
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Attach click events to project cards
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const projectId = card.getAttribute('data-id');
+                if (projectId) openGallery(projectId);
+            });
+            // Add cursor pointer to indicate clickable
+            card.style.cursor = 'pointer';
+        });
+
+        // Simple Filter Script (Existing)
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active to clicked
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
